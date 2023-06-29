@@ -44,7 +44,6 @@ This command will build the Docker image using the Dockerfile in the current dir
 Change the `DB_CONN` in the `.env` file to `DB_CONN=postgresql://postgres:postgres@postgres:5432/fastapi`.
 
 
-
 ## Networking in Docker
 Docker containers are isolated from each other. This means that they can’t communicate with each other by default. This isolation is a good thing, because it prevents containers from interfering with each other. However, it also means that we need to configure the networking to allow containers to communicate with each other. In the real world, beyond the realm of the simple hello-world tutorial, running just one container isn’t enough for most apps. A modern application typically consists of a few components – such as a database, a web server, or some microservices.
 
