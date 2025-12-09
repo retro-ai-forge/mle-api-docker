@@ -5,6 +5,11 @@ Now that we created the API that connects to the Database, we can create a Docke
 ```bash
 # in case something is messed up use the following commands
 
+# list running container
+sudo docker ps
+# all created and status
+sudo docker ps -a
+
 # debug logs
 sudo docker logs d96d37852afe
 
