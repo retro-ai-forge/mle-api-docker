@@ -2,6 +2,22 @@
 
 Now that we created the API that connects to the Database, we can create a Docker image for the API and run it in a container. We will use the Dockerfile that we created in the previous section to create the Docker image. We will also use the **docker-compose.yml** file to run the API in a container.
 
+```bash
+# in case something is messed up use the following commands
+
+# debug logs
+sudo docker logs d96d37852afe
+
+# handle containers
+sudo docker start | stop id
+sudo docker rm id
+
+# cleanup docker cache
+sudo docker system prune -a
+
+# docker network is needed or they cannot communicate
+```
+
 For that please create a Dockerfile in the **\service** folder with the following content:
 
 ```Dockerfile

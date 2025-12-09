@@ -46,6 +46,15 @@ pip install jupyter
 
 ### Setup
 
+#### **`Linux`**
+Install from app store
+```sh
+docker
+
+# and psql
+sudo apt install postgres
+```
+
 - You need to install **Docker** for this task. Please **install the Desktop version** (for MacOS with M1/M2 chips there is no alternative). You can find the installation instructions [**here**](https://docs.docker.com/get-docker/).
 
 - Also you need to install `psql` to interact with the database. 
